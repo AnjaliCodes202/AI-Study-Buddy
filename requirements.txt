@@ -1,0 +1,16 @@
+streamlit
+pandas
+python-dotenv
+pypdf
+groq
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+fastembed
+passlib
+altair
+pymongo
+dnspython
+bcrypt==4.0.1
+certifi

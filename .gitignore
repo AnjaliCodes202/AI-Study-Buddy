@@ -1,0 +1,15 @@
+# User Specific Files
+.env
+
+# Python Temporary Files
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# System Files
+.DS_Store
+.streamlit/secrets.toml
